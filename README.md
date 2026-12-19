@@ -7,6 +7,10 @@
 [![Blog](https://img.shields.io/badge/Blog-nvic.cc-24292f?style=flat-square&logo=rss&logoColor=white)](https://nvic.cc)
 [![GitHub](https://img.shields.io/badge/GitHub-NVICBreak-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/NVICBreak)
 
+<div align="center">
+  <img src="https://dxrating.luoling.moe/api/luoxue/genImage/501165441611004" alt="DX RATING" />
+</div>
+
 </div>
 
 ---
