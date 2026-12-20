@@ -21,7 +21,7 @@ I'm diving deep into **embedded development** and **electronics technology**. In
 
 - 🔧 **Focus:** STM32 / C & C++ firmware, PCB layout, and ROS robotics
 - 🤖 **Currently:** Working on control systems & repository workflows for RoboMaster
-- 🌱 **Exploring:** AI applications, automation scripts, and visual design
+- 🌱 **Exploring:** AI applications, cybersecurity, automation scripts, visual design and so on
 
 ---
 
