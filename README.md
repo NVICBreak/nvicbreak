@@ -33,14 +33,6 @@ I'm diving deep into **embedded development** and **electronics technology**. In
 | **Software & DevOps** | ![Software](https://skillicons.dev/icons?i=py,linux,git,github,githubactions&theme=dark) |
 | **Design & Knowledge** | ![Design](https://skillicons.dev/icons?i=ps,obsidian&theme=dark) |
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NVICBreak&show_icons=true&theme=default&hide_border=true" alt="Tushan Asahi's GitHub Stats" />
-</div>
-
 <div align="center">
   <sub>Powered by caffeine, solder fumes, and questionable late-night commits.</sub>
 </div>
